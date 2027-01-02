@@ -1,0 +1,9 @@
+let var1 = 12345
+let city = " Lahore"
+let country;
+
+//  not to use var beccuase of difficulty in funtional and block scope
+
+console.table([ var1, city , country ]);
+
+console.log( city);
